@@ -1,0 +1,31 @@
+{
+  "name": "docs-mfe",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "apps/docs-mfe/src",
+  "projectType": "application",
+  "tags": [],
+  "// targets": "to see all targets run: nx show project docs-mfe --web",
+  "targets": {
+    "serve": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "pnpm run serve",
+        "cwd": "apps/docs-mfe"
+      }
+    },
+    "build": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "pnpm run build",
+        "cwd": "apps/docs-mfe"
+      }
+    },
+    "preview": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "pnpm run preview",
+        "cwd": "apps/docs-mfe"
+      }
+    }
+  }
+}
