@@ -48,13 +48,17 @@ export default defineConfig({
       dts: false,
       exposes: {
         './App': './src/App.tsx',
+        './styles': './src/styles.css',
+        './theme': './src/theme.css',
       },
       shared: {
         react: { singleton: true, requiredVersion: '^19.0.0' },
         'react-dom': { singleton: true, requiredVersion: '^19.0.0' },
         'react/': { singleton: true },
         'react-dom/': { singleton: true },
+        'react-router-dom': { singleton: true, requiredVersion: '^7.0.0' },
         zustand: { singleton: true },
+        'use-sync-external-store': { singleton: true, requiredVersion: '^1.0.0' },
         '@nashta-hajj/shared-types': { singleton: true },
       },
     }),

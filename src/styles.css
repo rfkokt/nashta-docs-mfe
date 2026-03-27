@@ -1,3 +1,5 @@
+/* eslint-disable */
+/* stylelint-disable */
 @import 'tailwindcss';
 
 /* Scan UI Kit for Tailwind classes (Monorepo dev) */
@@ -5,6 +7,7 @@
 @source "../../../libs/shared-components/src";
 
 /* Scan UI Kit for Tailwind classes (Standalone node_modules) */
+/* eslint-disable */
 @source "../node_modules/@nashta-hajj/ui-kit/src";
 @source "../node_modules/@nashta-hajj/shared-components/src";
 

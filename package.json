@@ -12,25 +12,30 @@
   },
   "dependencies": {
     "@nashta-hajj/mock-api": "*",
-    "@nashta-hajj/ui-kit": "*",
+    "@nashta-hajj/shared-api": "*",
     "@nashta-hajj/shared-components": "*",
     "@nashta-hajj/shared-monitoring": "*",
-    "@nashta-hajj/shared-types": "*",
-    "@nashta-hajj/shared-api": "*",
+    "@nashta-hajj/shared-types": "^0.1.3",
+    "@nashta-hajj/ui-kit": "^0.1.1",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "react-router-dom": "^7.13.0",
     "react-icons": "^5.5.0",
+    "react-markdown": "^10.1.0",
+    "react-router-dom": "^7.13.0",
+    "rehype-highlight": "^7.0.2",
+    "remark-gfm": "^4.0.1",
+    "use-sync-external-store": "^1.6.0",
+    "yup": "^1.7.1",
     "zustand": "^5.0.0"
   },
   "devDependencies": {
+    "@module-federation/vite": "^1.11.0",
+    "@tailwindcss/vite": "^4.0.0",
     "@types/node": "^25.3.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
-    "@module-federation/vite": "^1.11.0",
-    "@tailwindcss/vite": "^4.0.0",
-    "tailwindcss": "^4.0.0",
     "@vitejs/plugin-react": "^4.5.0",
+    "tailwindcss": "^4.0.0",
     "vite": "^7.3.1"
   }
 }
