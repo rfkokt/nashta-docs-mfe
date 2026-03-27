@@ -1,6 +1,6 @@
 import { StrictMode, useState, useEffect, type FormEvent } from 'react';
 import { createRoot } from 'react-dom/client';
-import { BrowserRouter } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { useAuthStore } from '@nashta-hajj/shared-types';
 import { initMsw } from '@nashta-hajj/mock-api';
 import { initMonitoring } from '@nashta-hajj/shared-monitoring';
@@ -148,7 +148,12 @@ async function bootstrap() {
                 Standalone Mode - Secured (Port 4003)
               </p>
             </header>
-            <App />
+            <Routes>
+              {/* Redirect root to /docs */}
+              <Route path="/" element={<Navigate to="/docs" replace />} />
+              {/* All /docs/* routes go to App with basename */}
+              <Route path="/docs/*" element={<App />} />
+            </Routes>
           </div>
         </StandaloneAuthGuard>
       </BrowserRouter>
